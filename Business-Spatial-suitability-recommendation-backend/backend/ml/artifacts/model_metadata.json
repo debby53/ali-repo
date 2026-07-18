@@ -1,0 +1,66 @@
+{
+  "model": "RandomForestClassifier",
+  "best_params": {
+    "max_depth": "8",
+    "max_features": "0.7",
+    "min_samples_leaf": "4",
+    "min_samples_split": "5",
+    "n_estimators": "114",
+    "class_weight": "balanced",
+    "bootstrap": "True",
+    "oob_score": "True",
+    "random_state": "42",
+    "n_jobs": "1"
+  },
+  "features": [
+    "comp_count_300",
+    "comp_count_500",
+    "comp_count_1k",
+    "traffic_morning",
+    "traffic_midday",
+    "traffic_evening",
+    "dist_transport",
+    "dist_market",
+    "dist_road",
+    "pop_density",
+    "road_type",
+    "avg_traffic",
+    "traffic_peak_ratio",
+    "comp_gradient",
+    "access_score",
+    "market_exposure"
+  ],
+  "base_features": [
+    "comp_count_300",
+    "comp_count_500",
+    "comp_count_1k",
+    "traffic_morning",
+    "traffic_midday",
+    "traffic_evening",
+    "dist_transport",
+    "dist_market",
+    "dist_road",
+    "pop_density",
+    "road_type"
+  ],
+  "engineered_features": [
+    "avg_traffic",
+    "traffic_peak_ratio",
+    "comp_gradient",
+    "access_score",
+    "market_exposure"
+  ],
+  "target": "reference_label",
+  "business_category": "personal_care_services",
+  "clusters_train": [
+    "Kimironko",
+    "Remera"
+  ],
+  "cluster_test": "Kacyiru",
+  "n_train": 145,
+  "n_test": 42,
+  "test_auc_roc": 0.9844,
+  "test_f1": 0.6939,
+  "oob_score": 0.8345,
+  "shap_base_value": 0.5045
+}
